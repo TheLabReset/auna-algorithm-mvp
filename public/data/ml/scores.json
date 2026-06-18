@@ -1,6 +1,6 @@
 {
   "timestamp": "2026-05-04T08:30:00.000Z",
-  "client": "Verisure Perú",
+  "client": "Auna",
   "individual": {
     "search": {
       "base": 8.8,
@@ -28,7 +28,7 @@
     "social": 0.20,
     "intent": 0.35
   },
-  "verisure_awareness_score": {
+  "auna_opportunity_score": {
     "current": 76,
     "components": {
       "search_interest": 84,
@@ -38,6 +38,6 @@
       "conversion_efficiency": 70
     },
     "trend": "+5.2%",
-    "recommendation": "Se sugiere reforzar la inversión en Meta lead ads y Google Search durante la ventana de fin de año, priorizando mensajes de doble verificación, ZeroVision y monitoreo continuo."
+    "recommendation": "Se sugiere reforzar la inversión en Meta lead ads y Google Search durante la ventana de invierno, priorizando mensajes de cobertura familiar, Oncosalud y telemedicina Dr. Auna."
   }
 }

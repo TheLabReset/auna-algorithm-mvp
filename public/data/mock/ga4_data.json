@@ -1,95 +1,95 @@
 {
   "timestamp": "2026-05-04T22:55:00Z",
   "source": "Google Analytics 4 (Mock)",
-  "property": "Verisure Perú - verisure.pe (Demo)",
-  "client": "Verisure Perú",
+  "property": "Auna - auna.org/pe (Demo)",
+  "client": "Auna",
   "dateRange": {
     "start": "2026-04-04",
     "end": "2026-05-04"
   },
   "overview": {
-    "totalUsers": 56800,
-    "activeUsers": 47200,
-    "newUsers": 40800,
-    "sessions": 70000,
-    "averageSessionDuration": "2m 48s",
-    "bounceRate": 0.362,
-    "conversions": 1500,
-    "conversionRate": 0.0214
+    "totalUsers": 78000,
+    "activeUsers": 64800,
+    "newUsers": 54000,
+    "sessions": 96000,
+    "averageSessionDuration": "2m 54s",
+    "bounceRate": 0.345,
+    "conversions": 4500,
+    "conversionRate": 0.0469
   },
   "topPages": [
     {
       "page": "/",
-      "views": 25000,
-      "uniquePageviews": 20800,
-      "avgTimeOnPage": "2m 52s",
-      "exitRate": 0.30,
-      "conversionRate": 0.024
+      "views": 34000,
+      "uniquePageviews": 28200,
+      "avgTimeOnPage": "2m 58s",
+      "exitRate": 0.29,
+      "conversionRate": 0.030
     },
     {
-      "page": "/precio-alarma",
-      "views": 15000,
-      "uniquePageviews": 12400,
-      "avgTimeOnPage": "3m 25s",
-      "exitRate": 0.22,
-      "conversionRate": 0.058
+      "page": "/planes-de-salud",
+      "views": 21000,
+      "uniquePageviews": 17400,
+      "avgTimeOnPage": "3m 32s",
+      "exitRate": 0.21,
+      "conversionRate": 0.062
     },
     {
-      "page": "/nuestra-alarma",
-      "views": 12000,
-      "uniquePageviews": 9800,
-      "avgTimeOnPage": "3m 08s",
-      "exitRate": 0.28,
-      "conversionRate": 0.034
+      "page": "/oncosalud",
+      "views": 16000,
+      "uniquePageviews": 13100,
+      "avgTimeOnPage": "3m 18s",
+      "exitRate": 0.25,
+      "conversionRate": 0.044
     },
     {
-      "page": "/alarmas-negocio",
-      "views": 10000,
-      "uniquePageviews": 8200,
-      "avgTimeOnPage": "3m 14s",
-      "exitRate": 0.26,
-      "conversionRate": 0.046
+      "page": "/dr-auna",
+      "views": 13000,
+      "uniquePageviews": 10600,
+      "avgTimeOnPage": "2m 46s",
+      "exitRate": 0.27,
+      "conversionRate": 0.052
     },
     {
-      "page": "/servicios/zerovision",
-      "views": 8000,
-      "uniquePageviews": 6600,
+      "page": "/sedes",
+      "views": 9500,
+      "uniquePageviews": 7800,
       "avgTimeOnPage": "2m 40s",
-      "exitRate": 0.34,
-      "conversionRate": 0.020
+      "exitRate": 0.31,
+      "conversionRate": 0.024
     }
   ],
   "searchTerms": [
     {
-      "term": "verisure",
+      "term": "auna",
       "searches": 4820,
       "resultClicks": 4280,
       "conversionRate": 0.094,
       "trend": "rising"
     },
     {
-      "term": "alarma para casa",
+      "term": "plan de salud",
       "searches": 3640,
       "resultClicks": 2980,
       "conversionRate": 0.072,
       "trend": "rising"
     },
     {
-      "term": "camaras de seguridad",
+      "term": "oncosalud",
       "searches": 2920,
       "resultClicks": 2380,
-      "conversionRate": 0.058,
-      "trend": "rising"
-    },
-    {
-      "term": "alarmas monitoreadas",
-      "searches": 1880,
-      "resultClicks": 1620,
       "conversionRate": 0.086,
       "trend": "rising"
     },
     {
-      "term": "alarma para negocio",
+      "term": "seguro medico familiar",
+      "searches": 1880,
+      "resultClicks": 1620,
+      "conversionRate": 0.058,
+      "trend": "rising"
+    },
+    {
+      "term": "dr auna telemedicina",
       "searches": 1420,
       "resultClicks": 1180,
       "conversionRate": 0.094,
@@ -98,23 +98,23 @@
   ],
   "demographics": {
     "age": {
-      "18-24": 0.04,
-      "25-34": 0.22,
-      "35-44": 0.38,
-      "45-54": 0.26,
-      "55+": 0.10
+      "18-24": 0.05,
+      "25-34": 0.28,
+      "35-44": 0.34,
+      "45-54": 0.22,
+      "55+": 0.11
     },
     "gender": {
-      "male": 0.52,
-      "female": 0.47,
+      "male": 0.41,
+      "female": 0.58,
       "other": 0.01
     },
     "locations": {
       "Lima Moderna": 0.35,
-      "Lima Norte": 0.20,
-      "Lima Este": 0.14,
-      "Lima Sur": 0.13,
-      "Lima Centro y otros": 0.11,
+      "Lima Top": 0.20,
+      "Lima Norte": 0.14,
+      "Lima Este": 0.13,
+      "Lima Sur y otros": 0.11,
       "Callao": 0.07
     }
   },
@@ -124,81 +124,81 @@
     "tablet": 0.04
   },
   "leadGeneration": {
-    "totalLeads": 1500,
-    "qualifiedLeads": 1050,
-    "qualificationRate": 0.70,
-    "solicitudesCotizacion": 1500,
-    "cotizacionesCalificadas": 1050,
-    "instalacionesCompletadas": 120,
+    "totalLeads": 4500,
+    "qualifiedLeads": 2925,
+    "qualificationRate": 0.65,
+    "solicitudesAfiliacion": 4500,
+    "afiliacionesCalificadas": 2925,
+    "afiliacionesCompletadas": 540,
     "leadsBySource": [
       {
         "source": "meta_ads",
-        "leads": 780,
-        "qualified": 547,
-        "avgLeadScore": 74
+        "leads": 2050,
+        "qualified": 1370,
+        "avgLeadScore": 76
       },
       {
         "source": "google_search",
-        "leads": 420,
-        "qualified": 295,
+        "leads": 1150,
+        "qualified": 770,
         "avgLeadScore": 82
       },
       {
         "source": "organic_search",
-        "leads": 130,
-        "qualified": 95,
-        "avgLeadScore": 70
-      },
-      {
-        "source": "youtube",
-        "leads": 60,
-        "qualified": 42,
-        "avgLeadScore": 62
+        "leads": 460,
+        "qualified": 300,
+        "avgLeadScore": 72
       },
       {
         "source": "tiktok_ads",
-        "leads": 70,
-        "qualified": 50,
-        "avgLeadScore": 58
+        "leads": 530,
+        "qualified": 310,
+        "avgLeadScore": 62
+      },
+      {
+        "source": "youtube",
+        "leads": 200,
+        "qualified": 120,
+        "avgLeadScore": 64
       },
       {
         "source": "direct",
-        "leads": 40,
-        "qualified": 21,
-        "avgLeadScore": 66
+        "leads": 110,
+        "qualified": 55,
+        "avgLeadScore": 68
       }
     ]
   },
   "interestAreas": {
-    "alarmas_residenciales": {
+    "planes_de_salud": {
       "pageviews": 26800,
       "avgTimeOnPage": "3m 02s",
       "bounceRate": 0.30
     },
-    "camaras_videovigilancia": {
+    "prevencion_oncologica": {
       "pageviews": 18400,
       "avgTimeOnPage": "2m 52s",
       "bounceRate": 0.34
     },
-    "alarmas_negocio": {
+    "telemedicina_dr_auna": {
       "pageviews": 14600,
       "avgTimeOnPage": "3m 14s",
       "bounceRate": 0.28
     },
-    "monitoreo_continuo": {
+    "chequeos_preventivos": {
       "pageviews": 9800,
       "avgTimeOnPage": "2m 38s",
       "bounceRate": 0.36
     },
-    "proteccion_familiar": {
+    "maternidad_y_mujer": {
       "pageviews": 6200,
       "avgTimeOnPage": "2m 20s",
       "bounceRate": 0.40
     }
   },
   "metadata": {
-    "note": "Mock data para MVP. Verisure Perú (cliente demo)",
-    "actualIntegration": "Requiere acceso al property GA4 de verisure.pe",
+    "note": "Mock data para MVP. Auna (cliente demo)",
+    "actualIntegration": "Requiere acceso al property GA4 de auna.org/pe",
     "updateFrequency": "Diaria automática una vez integrado"
   }
 }

@@ -1,22 +1,22 @@
 {
   "generated_at": "2026-05-04T08:30:00.000Z",
-  "client": "Verisure Perú",
+  "client": "Auna",
   "budget": [
     {
       "channel": "meta_ads",
       "type": "increase",
-      "from": 40,
-      "to": 44,
+      "from": 42,
+      "to": 46,
       "change": "+4.0%",
       "impact": 180,
       "confidence": "high",
-      "reason": "Meta lead ads sostiene CPL $21,67 con volumen creciente en la audiencia Hogar Familiar Lima Moderna"
+      "reason": "Meta lead ads sostiene CPL $7,80 con volumen creciente en la audiencia Familia Joven Lima"
     },
     {
       "channel": "youtube",
       "type": "maintain",
-      "from": 10,
-      "to": 10,
+      "from": 8,
+      "to": 8,
       "change": "0%",
       "impact": 0,
       "confidence": "high",
@@ -25,8 +25,8 @@
     {
       "channel": "google_search",
       "type": "decrease",
-      "from": 35,
-      "to": 31,
+      "from": 30,
+      "to": 26,
       "change": "-4.0%",
       "impact": 60,
       "confidence": "medium",
@@ -36,42 +36,42 @@
   "actions": [
     {
       "priority": "high",
-      "action": "Reforzar Meta Reels con creatividades enfocadas en doble verificación y respuesta inmediata",
+      "action": "Se sugiere reforzar Meta Reels con creatividades enfocadas en cobertura familiar y atención preventiva",
       "source": "ML Trend Analysis"
     },
     {
       "priority": "high",
-      "action": "Capturar la demanda de marca en Google Search con campaña Brand dedicada",
+      "action": "Se sugiere capturar la demanda de marca en Google Search con campaña Brand dedicada",
       "source": "Google Trends"
     },
     {
       "priority": "high",
-      "action": "Amplificar contenido educativo sobre monitoreo continuo, ZeroVision y app My Verisure",
+      "action": "Se sugiere amplificar contenido educativo sobre chequeos preventivos, Oncosalud y telemedicina Dr. Auna",
       "source": "Meta Social Listening"
     },
     {
       "priority": "high",
-      "action": "Priorizar alarma para casa, cámaras de seguridad y alarma para negocio en el calendario editorial",
+      "action": "Se sugiere priorizar plan de salud, oncosalud y seguro medico familiar en el calendario editorial",
       "source": "Multi-Source Analysis"
     },
     {
       "priority": "medium",
-      "action": "Subir Meta lead ads de 40% a 44% del presupuesto durante la ventana de fin de año",
+      "action": "Se sugiere subir Meta lead ads de 42% a 46% del presupuesto durante la ventana de invierno",
       "source": "ML Budget Optimizer"
     },
     {
       "priority": "medium",
-      "action": "Reforzar la landing /precio-alarma con tasa de conversión actual de 5,8%",
+      "action": "Se sugiere reforzar la landing /planes-de-salud con tasa de conversión actual de 5,8%",
       "source": "Google Analytics 4"
     },
     {
       "priority": "medium",
-      "action": "Evaluar segmentación geo dedicada para Lima Norte y Lima Este con foco en PyME",
+      "action": "Se sugiere evaluar segmentación geo dedicada para Lima Norte y Lima Este con foco en la audiencia Familia Joven Lima",
       "source": "Google Trends"
     },
     {
       "priority": "medium",
-      "action": "Pilotar Spark Ads con creadores del nicho seguridad ciudadana y hogar protegido",
+      "action": "Se sugiere pilotar Spark Ads con creadores del nicho de bienestar y salud preventiva",
       "source": "TikTok Trends"
     }
   ]

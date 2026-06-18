@@ -1,90 +1,90 @@
 {
   "timestamp": "2026-05-04T17:02:08.274Z",
   "region": "PE",
-  "category": "Home & Garden > Home Security",
+  "category": "Health > Health Insurance",
   "source": "Google Trends (Curated Fallback)",
-  "client": "Verisure Perú",
+  "client": "Auna",
   "keywords": [
     {
-      "keyword": "alarma para casa",
-      "average_interest": 88,
+      "keyword": "plan de salud",
+      "average_interest": 90,
       "trend": "rising",
       "peak_score": 100,
-      "growth_3m": "+34%",
+      "growth_3m": "+32%",
       "top_regions": {
         "Lima": 100,
-        "Callao": 76,
-        "Arequipa": 62,
-        "Trujillo": 55,
-        "Piura": 48
+        "Callao": 78,
+        "Arequipa": 64,
+        "Trujillo": 56,
+        "Piura": 49
       },
       "rising_queries": [
-        "alarma para casa lima",
-        "alarma con monitoreo 24 horas",
-        "alarma residencial precio"
+        "plan de salud familiar lima",
+        "plan de salud sin carencia",
+        "plan de salud precio"
       ],
       "related_topics": [
         {
-          "title": "Prosegur Alarmas",
+          "title": "Sanna",
           "type": "Brand",
-          "value": 82
+          "value": 80
         },
         {
-          "title": "Verisure Perú",
+          "title": "Auna",
           "type": "Brand",
           "value": 78
         },
         {
-          "title": "Seguridad ciudadana",
+          "title": "Seguro de salud",
           "type": "Topic",
-          "value": 70
+          "value": 72
         }
       ],
       "source": "curated"
     },
     {
-      "keyword": "camaras de seguridad",
-      "average_interest": 92,
+      "keyword": "oncosalud",
+      "average_interest": 86,
       "trend": "rising",
       "peak_score": 100,
-      "growth_3m": "+28%",
+      "growth_3m": "+24%",
       "top_regions": {
         "Lima": 100,
         "Callao": 80,
-        "Arequipa": 68,
-        "Trujillo": 60,
-        "Cusco": 52
+        "Arequipa": 66,
+        "Trujillo": 58,
+        "Cusco": 50
       },
       "rising_queries": [
-        "camaras de seguridad para casa",
-        "camara wifi exterior",
-        "instalacion camaras lima"
+        "oncosalud planes precio",
+        "afiliarse a oncosalud",
+        "oncosalud cobertura"
       ],
       "related_topics": [
         {
-          "title": "Videovigilancia",
+          "title": "Prevención oncológica",
           "type": "Topic",
-          "value": 90
+          "value": 88
         },
         {
-          "title": "Doble verificación",
+          "title": "Plan oncológico",
           "type": "Topic",
-          "value": 64
+          "value": 70
         },
         {
-          "title": "ZeroVision",
+          "title": "Detección temprana",
           "type": "Topic",
-          "value": 58
+          "value": 60
         }
       ],
       "source": "curated"
     },
     {
-      "keyword": "alarmas monitoreadas",
+      "keyword": "seguro medico familiar",
       "average_interest": 74,
       "trend": "rising",
       "peak_score": 90,
-      "growth_3m": "+30%",
+      "growth_3m": "+28%",
       "top_regions": {
         "Lima": 100,
         "Callao": 72,
@@ -93,23 +93,23 @@
         "Chiclayo": 44
       },
       "rising_queries": [
-        "alarma monitoreada con app",
-        "central de alarmas peru",
-        "alarma con respuesta policial"
+        "seguro medico familiar precio",
+        "mejor seguro de salud peru",
+        "seguro de salud con maternidad"
       ],
       "related_topics": [
         {
-          "title": "Central Receptora",
+          "title": "Cobertura sin carencia",
           "type": "Topic",
-          "value": 78
+          "value": 76
         },
         {
-          "title": "Monitoreo 24/7",
+          "title": "Maternidad",
           "type": "Topic",
-          "value": 84
+          "value": 80
         },
         {
-          "title": "Aviso PNP",
+          "title": "Emergencias 24h",
           "type": "Topic",
           "value": 62
         }
@@ -117,11 +117,11 @@
       "source": "curated"
     },
     {
-      "keyword": "verisure peru",
+      "keyword": "auna salud",
       "average_interest": 68,
       "trend": "rising",
       "peak_score": 86,
-      "growth_3m": "+42%",
+      "growth_3m": "+40%",
       "top_regions": {
         "Lima": 100,
         "Callao": 70,
@@ -130,23 +130,23 @@
         "Piura": 40
       },
       "rising_queries": [
-        "verisure precio",
-        "verisure cotizacion",
-        "verisure opiniones"
+        "auna salud precio",
+        "auna afiliacion",
+        "auna opiniones"
       ],
       "related_topics": [
         {
-          "title": "ZeroVision",
+          "title": "Dr. Auna",
           "type": "Topic",
-          "value": 80
+          "value": 78
         },
         {
-          "title": "Doble verificación",
+          "title": "Clínica Delgado",
           "type": "Topic",
           "value": 74
         },
         {
-          "title": "My Verisure App",
+          "title": "Oncosalud",
           "type": "Topic",
           "value": 66
         }
@@ -154,11 +154,11 @@
       "source": "curated"
     },
     {
-      "keyword": "prosegur alarmas",
+      "keyword": "clinica internacional",
       "average_interest": 78,
       "trend": "stable",
       "peak_score": 92,
-      "growth_3m": "+14%",
+      "growth_3m": "+12%",
       "top_regions": {
         "Lima": 100,
         "Callao": 76,
@@ -167,23 +167,23 @@
         "Cusco": 48
       },
       "rising_queries": [
-        "prosegur movistar",
-        "prosegur alarma precio",
-        "prosegur instalacion"
+        "clinica internacional planes",
+        "clinica internacional citas",
+        "clinica internacional sedes"
       ],
       "related_topics": [
         {
-          "title": "Movistar",
+          "title": "Rímac",
           "type": "Brand",
-          "value": 92
+          "value": 88
         },
         {
-          "title": "Bundle telco",
+          "title": "EPS",
           "type": "Topic",
           "value": 70
         },
         {
-          "title": "Promo instalación",
+          "title": "Especialidades",
           "type": "Topic",
           "value": 66
         }
@@ -191,11 +191,11 @@
       "source": "curated"
     },
     {
-      "keyword": "alarma para negocio",
-      "average_interest": 70,
+      "keyword": "telemedicina peru",
+      "average_interest": 66,
       "trend": "rising",
-      "peak_score": 88,
-      "growth_3m": "+38%",
+      "peak_score": 84,
+      "growth_3m": "+36%",
       "top_regions": {
         "Lima": 100,
         "Callao": 74,
@@ -204,23 +204,23 @@
         "Chiclayo": 44
       },
       "rising_queries": [
-        "alarma para bodega",
-        "alarma para tienda lima",
-        "seguridad para restaurante"
+        "teleconsulta medica precio",
+        "dr auna telemedicina",
+        "consulta medica en linea"
       ],
       "related_topics": [
         {
-          "title": "Extorsión",
+          "title": "Salud digital",
           "type": "Topic",
-          "value": 88
+          "value": 84
         },
         {
-          "title": "Continuidad operativa",
+          "title": "Teleconsulta",
           "type": "Topic",
-          "value": 64
+          "value": 72
         },
         {
-          "title": "Asociación de Bodegueros",
+          "title": "Acceso ágil",
           "type": "Topic",
           "value": 56
         }
@@ -230,11 +230,11 @@
   ],
   "metadata": {
     "method": "Curated data (Apify unavailable)",
-    "note": "Keywords representativas del sector alarmas monitoreadas en Perú. Se priorizan términos de marca, categoría e intención de búsqueda en Lima Metropolitana y Callao.",
+    "note": "Keywords representativas del sector salud privada y planes de salud en Perú. Se priorizan términos de marca, categoría e intención de búsqueda en Lima Metropolitana y Callao.",
     "timeframe": "today 1-m",
     "apify_keywords": 0,
     "curated_keywords": 6,
     "market": "Perú, foco Lima Metropolitana y Callao",
-    "product": "Campaña Verisure Perú 2026"
+    "product": "Campaña Auna Perú 2026"
   }
 }

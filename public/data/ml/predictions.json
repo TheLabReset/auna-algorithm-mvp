@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-05-04T08:30:00.000Z",
-  "client": "Verisure Perú",
+  "client": "Auna",
   "model_versions": {
     "sentiment_analyzer": "1.0.0",
     "budget_optimizer": "1.0.0",
@@ -8,38 +8,38 @@
   },
   "sentiment_analysis": {
     "overall": {
-      "score": 0.74,
+      "score": 0.78,
       "category": "positive",
       "topics_analyzed": 5
     },
     "by_topic": {
-      "Inseguridad ciudadana y protección del hogar": {
-        "score": 0.62,
-        "category": "neutral",
+      "Prevención y salud familiar": {
+        "score": 0.80,
+        "category": "positive",
         "mentions": 18420,
         "engagement": 86
       },
-      "Cámaras de seguridad y videovigilancia": {
+      "Prevención oncológica y Oncosalud": {
         "score": 0.82,
         "category": "positive",
         "mentions": 12680,
         "engagement": 82
       },
-      "Extorsión y protección de negocios": {
-        "score": 0.46,
-        "category": "negative",
+      "Acceso a la salud y telemedicina": {
+        "score": 0.76,
+        "category": "positive",
         "mentions": 8540,
         "engagement": 78
       },
-      "Vacaciones, viajes y hogar protegido": {
+      "Maternidad y salud de la mujer": {
         "score": 0.84,
         "category": "positive",
         "mentions": 5980,
         "engagement": 74
       },
-      "Tecnología y monitoreo continuo": {
-        "score": 0.80,
-        "category": "positive",
+      "Planes de salud y cobertura": {
+        "score": 0.66,
+        "category": "neutral",
         "mentions": 3640,
         "engagement": 70
       }
@@ -50,22 +50,22 @@
     "timestamp": "2026-05-04T08:30:00.000Z",
     "individual": {
       "search": {
-        "base": 8.8,
-        "momentum": 0.42,
-        "final": 8.9
+        "base": 8.6,
+        "momentum": 0.40,
+        "final": 8.7
       },
       "trend": {
         "base": 8.0,
         "final": 8.0
       },
       "social": {
-        "sentiment": 7.4,
+        "sentiment": 7.8,
         "engagement": 7.6,
-        "final": 7.5
+        "final": 7.7
       },
       "intent": {
-        "conversion_rate": 0.0214,
-        "final": 7.2
+        "conversion_rate": 0.0240,
+        "final": 7.4
       }
     },
     "overall": 7.9,
@@ -78,44 +78,44 @@
   },
   "budget_optimization": {
     "current": {
-      "meta_ads": 40,
-      "google_search": 35,
-      "youtube": 10,
-      "tiktok_ads": 10,
-      "google_display": 5
+      "meta_ads": 42,
+      "google_search": 30,
+      "tiktok_ads": 12,
+      "youtube": 8,
+      "google_display": 8
     },
     "recommended": {
       "meta_ads": {
-        "percentage": 44,
-        "amount": 22000,
-        "expected_uplift": "+12% leads mensuales",
+        "percentage": 46,
+        "amount": 20700,
+        "expected_uplift": "+12% afiliaciones mensuales",
         "confidence": "high"
       },
       "google_search": {
-        "percentage": 31,
-        "amount": 15500,
-        "expected_uplift": "CPL más cercano al target $30",
+        "percentage": 26,
+        "amount": 11700,
+        "expected_uplift": "CPL más cercano al target $9",
         "confidence": "high"
       },
+      "tiktok_ads": {
+        "percentage": 12,
+        "amount": 5400,
+        "expected_uplift": "Alcance segmento 28 a 45 Lima",
+        "confidence": "medium"
+      },
       "youtube": {
-        "percentage": 10,
-        "amount": 5000,
+        "percentage": 8,
+        "amount": 3600,
         "expected_uplift": "VTR 27,4% y lift asistido al search",
         "confidence": "medium"
       },
-      "tiktok_ads": {
-        "percentage": 10,
-        "amount": 5000,
-        "expected_uplift": "Alcance segmento 30 a 45 Lima",
-        "confidence": "medium"
-      },
       "google_display": {
-        "percentage": 5,
-        "amount": 2500,
+        "percentage": 8,
+        "amount": 3600,
         "expected_uplift": "Remarketing y cierre de embudo",
         "confidence": "medium"
       }
     },
-    "expected_uplift": "+180 leads mensuales adicionales"
+    "expected_uplift": "+220 afiliaciones mensuales adicionales"
   }
 }
