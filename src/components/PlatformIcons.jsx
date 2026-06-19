@@ -1,4 +1,4 @@
-// Iconos oficiales de plataformas digitales — paths de Simple Icons (simpleicons.org).
+// Iconos oficiales de plataformas digitales, paths de Simple Icons (simpleicons.org).
 // Mantener intactos: representan la identidad visual oficial de cada plataforma.
 
 export const MetaIcon = ({ className = '', size = 24 }) => (

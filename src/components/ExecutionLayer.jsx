@@ -18,8 +18,8 @@ export default function ExecutionLayer() {
 
   const getStatusColor = (status) => {
     if (status === 'overperforming') return { bg: 'bg-fitzone-emerald/10', border: 'border-fitzone-emerald/30', text: 'text-fitzone-emerald', badge: 'bg-fitzone-emerald/20' };
-    if (status === 'performing') return { bg: 'bg-fitzone-cyan/10', border: 'border-fitzone-cyan/30', text: 'text-fitzone-cyan', badge: 'bg-fitzone-cyan/20' };
-    if (status === 'ontrack') return { bg: 'bg-fitzone-amber/10', border: 'border-fitzone-amber/30', text: 'text-fitzone-amber', badge: 'bg-fitzone-amber/20' };
+    if (status === 'performing') return { bg: 'bg-fitzone-cyan/10', border: 'border-fitzone-cyan/30', text: 'text-fitzone-darkPurple', badge: 'bg-fitzone-cyan/20' };
+    if (status === 'ontrack') return { bg: 'bg-fitzone-amber/10', border: 'border-fitzone-amber/30', text: 'text-fitzone-darkOrange', badge: 'bg-fitzone-amber/20' };
     return { bg: 'bg-fitzone-red/10', border: 'border-fitzone-red/30', text: 'text-fitzone-red', badge: 'bg-fitzone-red/20' };
   };
 
@@ -43,7 +43,7 @@ export default function ExecutionLayer() {
       <div className="bg-fitzone-slate rounded-xl sm:rounded-2xl shadow-lg p-4 sm:p-5 lg:p-6 border border-fitzone-purple/10">
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4">
           <div>
-            <h2 className="text-base sm:text-lg font-bold text-white mb-1 sm:mb-2">
+            <h2 className="text-base sm:text-lg font-bold text-fitzone-charcoal mb-1 sm:mb-2">
               {LAYER_CONFIG.execution.name}
             </h2>
             <p className="text-xs sm:text-sm text-fitzone-textGray">
@@ -57,7 +57,7 @@ export default function ExecutionLayer() {
             </div>
             <span className="px-2 sm:px-3 py-1 bg-fitzone-emerald text-fitzone-charcoal rounded-full text-xs sm:text-sm font-medium flex items-center gap-1">
               <PlayCircle className="w-3 h-3 sm:w-4 sm:h-4" />
-              Live
+              En vivo
             </span>
           </div>
         </div>
@@ -71,8 +71,8 @@ export default function ExecutionLayer() {
               <DollarSign className="w-7 h-7 sm:w-8 sm:h-8 lg:w-10 lg:h-10" />
             </div>
             <div>
-              <h3 className="text-base sm:text-lg lg:text-xl font-bold">Presupuesto Mensual Verisure</h3>
-              <p className="text-white/90 mt-0.5 sm:mt-1 text-xs sm:text-sm">Distribución sugerida por canal digital para lead generation</p>
+              <h3 className="text-base sm:text-lg lg:text-xl font-bold">Presupuesto Mensual Auna</h3>
+              <p className="text-white/90 mt-0.5 sm:mt-1 text-xs sm:text-sm">Distribución sugerida por canal digital para captación de afiliaciones</p>
             </div>
           </div>
 
@@ -103,12 +103,12 @@ export default function ExecutionLayer() {
       {/* Budget Allocation by Channel */}
       <div className="bg-fitzone-slate rounded-xl sm:rounded-2xl shadow-lg p-4 sm:p-5 lg:p-6 border border-fitzone-purple/10">
         <div className="flex flex-col sm:flex-row sm:items-center gap-3 mb-4 sm:mb-6">
-          <div className="w-10 h-10 sm:w-12 sm:h-12 bg-fitzone-cyan rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
+          <div className="w-10 h-10 sm:w-12 sm:h-12 bg-fitzone-purple rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
             <Target className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
           </div>
           <div>
-            <h3 className="text-sm sm:text-base font-bold text-white">Distribución por Canal Digital</h3>
-            <p className="text-xs sm:text-sm text-fitzone-textGray">Performance y asignación sugerida para captación de leads Verisure</p>
+            <h3 className="text-sm sm:text-base font-bold text-fitzone-charcoal">Distribución por Canal Digital</h3>
+            <p className="text-xs sm:text-sm text-fitzone-textGray">Performance y asignación sugerida para captación de afiliaciones Auna</p>
           </div>
         </div>
 
@@ -120,7 +120,7 @@ export default function ExecutionLayer() {
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 sm:gap-4">
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-2">
-                      <h4 className="font-bold text-white text-sm sm:text-base">
+                      <h4 className="font-bold text-fitzone-charcoal text-sm sm:text-base">
                         {key === 'meta_ads' ? 'Meta Ads (FB + IG)' :
                          key === 'google_search' ? 'Google Search' :
                          key === 'google_display' ? 'Google Display' :
@@ -136,20 +136,20 @@ export default function ExecutionLayer() {
                     </p>
                     <div className="grid grid-cols-2 gap-2 sm:gap-3 text-xs sm:text-sm">
                       <div>
-                        <p className="text-fitzone-textGray">Target</p>
-                        <p className="font-semibold text-white">{channel.target}</p>
+                        <p className="text-fitzone-textGray">Objetivo</p>
+                        <p className="font-semibold text-fitzone-charcoal">{channel.target}</p>
                       </div>
                       <div>
-                        <p className="text-fitzone-textGray">Performance Actual</p>
+                        <p className="text-fitzone-textGray">Rendimiento Actual</p>
                         <p className={`font-semibold ${colors.text}`}>{channel.current_performance}</p>
                       </div>
                     </div>
                   </div>
 
-                  <div className="text-left sm:text-center lg:text-right lg:min-w-[180px] pt-2 sm:pt-0 border-t sm:border-t-0 border-white/10 lg:border-none">
+                  <div className="text-left sm:text-center lg:text-right lg:min-w-[180px] pt-2 sm:pt-0 border-t sm:border-t-0 border-fitzone-mediumGray/40 lg:border-none">
                     <div className="flex lg:flex-col items-center lg:items-end gap-2 lg:gap-0">
                       <div className="lg:mb-2">
-                        <span className="text-lg sm:text-xl lg:text-2xl font-bold text-white">{channel.percentage}%</span>
+                        <span className="text-lg sm:text-xl lg:text-2xl font-bold text-fitzone-charcoal">{channel.percentage}%</span>
                       </div>
                       <div className="text-base sm:text-lg lg:text-xl font-bold text-fitzone-purple lg:mb-1">
                         ${formatThousands(channel.amount)}
@@ -161,7 +161,7 @@ export default function ExecutionLayer() {
 
                 {/* Progress bar */}
                 <div className="mt-3 sm:mt-4">
-                  <div className="w-full h-1.5 sm:h-2 bg-fitzone-charcoal rounded-full overflow-hidden">
+                  <div className="w-full h-1.5 sm:h-2 bg-fitzone-darkSlate rounded-full overflow-hidden">
                     <div
                       className={`h-full ${
                         channel.status === 'overperforming' ? 'bg-fitzone-emerald' :
@@ -185,7 +185,7 @@ export default function ExecutionLayer() {
             <AlertTriangle className="w-5 h-5 sm:w-6 sm:h-6 text-fitzone-charcoal" />
           </div>
           <div>
-            <h3 className="text-sm sm:text-base font-bold text-white">Recomendaciones de Optimización</h3>
+            <h3 className="text-sm sm:text-base font-bold text-fitzone-charcoal">Recomendaciones de Optimización</h3>
             <p className="text-xs sm:text-sm text-fitzone-textGray">Ajustes sugeridos basados en performance</p>
           </div>
         </div>
@@ -202,12 +202,12 @@ export default function ExecutionLayer() {
                   <span className={`px-2 sm:px-3 py-0.5 sm:py-1 rounded-full text-[10px] sm:text-xs font-bold ${
                     rec.type === 'increase' ? 'bg-fitzone-emerald/30 text-fitzone-emerald' :
                     rec.type === 'decrease' ? 'bg-fitzone-red/30 text-fitzone-red' :
-                    'bg-fitzone-cyan/30 text-fitzone-cyan'
+                    'bg-fitzone-cyan/30 text-fitzone-darkPurple'
                   }`}>
                     {rec.type === 'increase' ? 'Subida sugerida' :
                      rec.type === 'decrease' ? 'Bajada sugerida' : 'Sin cambios'}
                   </span>
-                  <span className="text-xs sm:text-sm font-semibold text-white uppercase">
+                  <span className="text-xs sm:text-sm font-semibold text-fitzone-charcoal">
                     {rec.channel === 'meta_ads' ? 'Meta Ads' :
                      rec.channel === 'google_search' ? 'Google Search' :
                      rec.channel === 'google_display' ? 'Google Display' :
@@ -218,12 +218,12 @@ export default function ExecutionLayer() {
                 {rec.from && rec.to && (
                   <div className="text-left sm:text-right">
                     <span className="text-[10px] sm:text-xs text-fitzone-textGray">Cambio</span>
-                    <p className="font-bold text-white text-sm sm:text-base">{rec.from}% → {rec.to}%</p>
+                    <p className="font-bold text-fitzone-charcoal text-sm sm:text-base">{rec.from}% → {rec.to}%</p>
                   </div>
                 )}
               </div>
 
-              <p className="text-white font-medium text-xs sm:text-sm lg:text-base mb-2">{rec.reason}</p>
+              <p className="text-fitzone-charcoal font-medium text-xs sm:text-sm lg:text-base mb-2">{rec.reason}</p>
               {rec.impact && (
                 <p className="text-xs sm:text-sm text-fitzone-emerald font-semibold flex items-center gap-1">
                   <TrendingUp className="w-3 h-3 sm:w-4 sm:h-4" />
@@ -243,8 +243,8 @@ export default function ExecutionLayer() {
               <Store className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
             </div>
             <div>
-              <h3 className="text-sm sm:text-base font-bold text-white">Performance por Servicio</h3>
-              <p className="text-xs sm:text-sm text-fitzone-textGray">Rendimiento de campaña por servicio Verisure monitoreado</p>
+              <h3 className="text-sm sm:text-base font-bold text-fitzone-charcoal">Rendimiento por Servicio</h3>
+              <p className="text-xs sm:text-sm text-fitzone-textGray">Rendimiento de campaña por línea de afiliación Auna monitoreada</p>
             </div>
           </div>
           <button
@@ -271,10 +271,10 @@ export default function ExecutionLayer() {
             .map((servicio, idx) => {
             return (
               <div key={servicio.id} className={`p-3 sm:p-4 lg:p-5 rounded-lg sm:rounded-xl border-2 ${
-                idx < 2 ? 'bg-fitzone-purple/5 border-fitzone-purple/30' : 'bg-fitzone-charcoal border-fitzone-slate'
+                idx < 2 ? 'bg-fitzone-purple/5 border-fitzone-purple/30' : 'bg-fitzone-darkSlate border-fitzone-mediumGray/40'
               }`}>
                 <div className="flex items-center justify-between mb-2 sm:mb-3">
-                  <h4 className="font-bold text-white text-sm sm:text-base">{servicio.nombre}</h4>
+                  <h4 className="font-bold text-fitzone-charcoal text-sm sm:text-base">{servicio.nombre}</h4>
                   {idx < 2 && (
                     <span className="px-2 sm:px-3 py-0.5 sm:py-1 rounded-full text-[10px] sm:text-xs font-bold bg-fitzone-purple/20 text-fitzone-lightPurple flex items-center gap-1">
                       <Star className="w-2.5 h-2.5 sm:w-3 sm:h-3" /> Destacado
@@ -285,10 +285,10 @@ export default function ExecutionLayer() {
                 <div className="space-y-2 sm:space-y-3 mb-3 sm:mb-4">
                   <div className="flex justify-between text-xs sm:text-sm">
                     <span className="text-fitzone-textGray">Leads</span>
-                    <span className="font-semibold text-white">{formatThousands(servicio.leads)}</span>
+                    <span className="font-semibold text-fitzone-charcoal">{formatThousands(servicio.leads)}</span>
                   </div>
                   <div className="flex justify-between text-xs sm:text-sm">
-                    <span className="text-fitzone-textGray">Instalaciones</span>
+                    <span className="text-fitzone-textGray">Afiliaciones</span>
                     <span className="font-semibold text-fitzone-emerald">{formatThousands(servicio.conversiones)}</span>
                   </div>
                   <div className="flex justify-between text-xs sm:text-sm">
@@ -298,14 +298,14 @@ export default function ExecutionLayer() {
                 </div>
 
                 {/* Lead Ads Metrics */}
-                <div className="pt-2 sm:pt-3 border-t border-fitzone-slate mb-2 sm:mb-3">
+                <div className="pt-2 sm:pt-3 border-t border-fitzone-mediumGray/40 mb-2 sm:mb-3">
                   <p className="text-[10px] sm:text-xs font-semibold text-fitzone-textGray mb-1.5 sm:mb-2 flex items-center gap-1">
                     <FileText className="w-2.5 h-2.5 sm:w-3 sm:h-3" /> Lead Ads (Meta)
                   </p>
                   <div className="grid grid-cols-2 gap-2 text-[10px] sm:text-xs">
                     <div>
                       <p className="text-fitzone-textGray">Formularios</p>
-                      <p className="font-semibold text-white">{servicio.leadAds.formularios}</p>
+                      <p className="font-semibold text-fitzone-charcoal">{servicio.leadAds.formularios}</p>
                     </div>
                     <div>
                       <p className="text-fitzone-textGray">Conv. Rate</p>
@@ -315,7 +315,7 @@ export default function ExecutionLayer() {
                 </div>
 
                 {/* WhatsApp Metrics */}
-                <div className="pt-2 sm:pt-3 border-t border-fitzone-slate">
+                <div className="pt-2 sm:pt-3 border-t border-fitzone-mediumGray/40">
                   <p className="text-[10px] sm:text-xs font-semibold text-fitzone-textGray mb-1.5 sm:mb-2 flex items-center gap-1">
                     <MessageCircle className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-fitzone-emerald" />
                     Atención por WhatsApp
@@ -323,7 +323,7 @@ export default function ExecutionLayer() {
                   <div className="grid grid-cols-2 gap-2 text-[10px] sm:text-xs">
                     <div>
                       <p className="text-fitzone-textGray">Conversaciones</p>
-                      <p className="font-semibold text-white">{formatThousands(servicio.whatsapp.conversaciones)}</p>
+                      <p className="font-semibold text-fitzone-charcoal">{formatThousands(servicio.whatsapp.conversaciones)}</p>
                     </div>
                     <div>
                       <p className="text-fitzone-textGray">Tasa Respuesta</p>
@@ -339,10 +339,10 @@ export default function ExecutionLayer() {
       </div>
 
       {/* Timing Recommendations */}
-      <div className="bg-fitzone-cyan text-white rounded-xl sm:rounded-2xl shadow-lg p-4 sm:p-6 lg:p-8">
+      <div className="bg-fitzone-purple text-white rounded-xl sm:rounded-2xl shadow-lg p-4 sm:p-6 lg:p-8">
         <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6">
           <Calendar className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />
-          <h3 className="text-base sm:text-lg font-bold">Timing Óptimo de Campaña</h3>
+          <h3 className="text-base sm:text-lg font-bold">Mejor Momento de Campaña</h3>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
@@ -350,19 +350,19 @@ export default function ExecutionLayer() {
             <h4 className="font-bold text-sm sm:text-base mb-2 sm:mb-3">Mejores horarios del día</h4>
             <div className="space-y-2">
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-2">
-                <span className="text-white/90 text-xs sm:text-sm">7:00 a 10:00 AM (salida laboral)</span>
-                <span className="px-2 py-0.5 sm:py-1 bg-white/20 rounded text-xs sm:text-sm font-bold w-fit">+0%</span>
+                <span className="text-white/90 text-xs sm:text-sm">7:00 a 10:00 (inicio de jornada, búsqueda de citas)</span>
+                <span className="px-2 py-0.5 sm:py-1 bg-white/20 rounded text-xs sm:text-sm font-bold w-fit">+10%</span>
               </div>
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-2">
-                <span className="text-white/90 text-xs sm:text-sm">12:00 a 2:00 PM (pausa laboral)</span>
+                <span className="text-white/90 text-xs sm:text-sm">12:00 a 14:00 (pausa laboral, comparación de planes)</span>
                 <span className="px-2 py-0.5 sm:py-1 bg-white/20 rounded text-xs sm:text-sm font-bold w-fit">+30%</span>
               </div>
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-2">
-                <span className="text-white/90 text-xs sm:text-sm">6:00 a 10:00 PM (hogar conectado, noticias)</span>
+                <span className="text-white/90 text-xs sm:text-sm">18:00 a 22:00 (hogar conectado, decisión familiar)</span>
                 <span className="px-2 py-0.5 sm:py-1 bg-fitzone-emerald/30 rounded text-xs sm:text-sm font-bold w-fit">+80%</span>
               </div>
             </div>
-            <p className="text-[10px] sm:text-xs text-white/90 mt-2 sm:mt-3">Pico observado de 6:00 a 10:00 PM, momento de planificación de compra tras la jornada y exposición a noticias de inseguridad</p>
+            <p className="text-[10px] sm:text-xs text-white/90 mt-2 sm:mt-3">Pico observado de 18:00 a 22:00, momento en que la familia evalúa y decide la afiliación tras la jornada</p>
           </div>
 
           <div className="bg-white/10 rounded-lg sm:rounded-xl p-3 sm:p-4 lg:p-5">
@@ -373,7 +373,7 @@ export default function ExecutionLayer() {
                 <span className="px-2 py-0.5 sm:py-1 bg-fitzone-emerald/30 rounded text-xs sm:text-sm font-bold w-fit">Muy Alta</span>
               </div>
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-2">
-                <span className="text-white/90 text-xs sm:text-sm">Viernes</span>
+                <span className="text-white/90 text-xs sm:text-sm">Domingo</span>
                 <span className="px-2 py-0.5 sm:py-1 bg-fitzone-emerald/30 rounded text-xs sm:text-sm font-bold w-fit">Muy Alta</span>
               </div>
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-2">
@@ -381,15 +381,15 @@ export default function ExecutionLayer() {
                 <span className="px-2 py-0.5 sm:py-1 bg-white/20 rounded text-xs sm:text-sm font-bold w-fit">Alta</span>
               </div>
             </div>
-            <p className="text-[10px] sm:text-xs text-white/90 mt-2 sm:mt-3">La decisión familiar de contratación se concentra entre jueves y sábado, alineada con la planificación del fin de semana</p>
+            <p className="text-[10px] sm:text-xs text-white/90 mt-2 sm:mt-3">La investigación y decisión familiar de afiliación se concentra entre jueves y domingo, cuando la familia compara planes con calma</p>
           </div>
         </div>
 
         <div className="mt-4 sm:mt-6 p-3 sm:p-4 bg-white/20 rounded-lg sm:rounded-xl">
           <p className="text-xs sm:text-sm font-semibold mb-1.5 sm:mb-2 flex items-center gap-1.5 sm:gap-2">
-            <Lightbulb className="w-3 h-3 sm:w-4 sm:h-4" /> Estacionalidad Verisure:
+            <Lightbulb className="w-3 h-3 sm:w-4 sm:h-4" /> Estacionalidad Auna:
           </p>
-          <p className="text-xs sm:text-sm">El pico anual del sector seguridad se concentra entre noviembre y enero (Navidad, viajes de verano, alta incidencia delictiva). Vacaciones de febrero a marzo y Fiestas Patrias de julio son ventanas relevantes para escalar lead generation.</p>
+          <p className="text-xs sm:text-sm">El pico anual del sector salud se concentra en la ventana de invierno, de mayo a agosto (enfermedades respiratorias, campañas de vacunación y mayor sensibilidad a la prevención). Enero, tras la gratificación y con los propósitos de año nuevo, es otra ventana relevante para escalar la captación de afiliaciones.</p>
         </div>
       </div>
     </div>
