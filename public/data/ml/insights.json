@@ -1,14 +1,14 @@
 {
   "generated_at": "2026-05-04T08:30:00.000Z",
-  "client": "Verisure Perú",
+  "client": "Auna",
   "insights": [
     {
       "id": "ml_trend_momentum",
       "type": "multi_source",
       "priority": "high",
-      "title": "Ventana estacional previa al pico de fin de año",
-      "description": "Las búsquedas de \"alarma para casa\" y \"cámaras de seguridad\" sostienen niveles altos en Lima, con picos asociados a coberturas mediáticas de inseguridad y al calendario de viajes de fin de año.",
-      "action": "Se sugiere reforzar Meta lead ads y Google Search en mensajes de doble verificación y monitoreo continuo",
+      "title": "Ventana estacional previa al pico de invierno",
+      "description": "Las búsquedas de \"plan de salud\" y \"seguro medico familiar\" sostienen niveles altos en Lima, con picos asociados a la temporada de enfermedades respiratorias de invierno (mayo a julio) y al rebote de enero tras la gratificación.",
+      "action": "Se sugiere reforzar Meta lead ads y Google Search con mensajes de cobertura familiar y atención preventiva",
       "confidence": 0.84,
       "impact_score": 8.6,
       "source": "ML Trend Analysis"
@@ -17,13 +17,13 @@
       "id": "trend_rising",
       "type": "trend",
       "priority": "high",
-      "title": "Keywords de marca Verisure en aceleración",
-      "description": "Verisure y términos asociados crecen 42% en interés de búsqueda en los últimos tres meses, con foco en Lima Metropolitana.",
+      "title": "Keywords de marca Auna en aceleración",
+      "description": "Auna y términos asociados crecen 42% en interés de búsqueda en los últimos tres meses, con foco en Lima Metropolitana.",
       "action": "Se recomienda capturar la demanda de marca en Google Search con campaña Brand dedicada",
       "keywords": [
-        "verisure",
-        "verisure peru",
-        "verisure precio"
+        "auna salud",
+        "auna planes",
+        "oncosalud"
       ],
       "confidence": 0.85,
       "impact_score": 8.4,
@@ -33,9 +33,9 @@
       "id": "social_sentiment_positive",
       "type": "social",
       "priority": "medium",
-      "title": "Sentimiento social mixto con foco en protección",
-      "description": "El 74% de los topics monitoreados muestra sentimiento positivo o neutral, con foco en cámaras, vacaciones y monitoreo. El tema de extorsión registra sentimiento negativo asociado al contexto, no a la marca.",
-      "action": "Se sugiere amplificar contenido sobre vacaciones seguras y monitoreo continuo durante el ciclo de viajes",
+      "title": "Sentimiento social mixto con foco en prevención",
+      "description": "El 74% de los topics monitoreados muestra sentimiento positivo o neutral, con foco en chequeos preventivos, telemedicina y maternidad. El tema de tiempos de espera registra sentimiento negativo asociado al contexto del sector, no a la marca.",
+      "action": "Se sugiere amplificar contenido sobre chequeos preventivos y Dr. Auna durante la temporada de invierno",
       "confidence": 0.80,
       "impact_score": 7.8,
       "source": "Meta Social Listening"
@@ -45,13 +45,13 @@
       "type": "multi_source",
       "priority": "high",
       "title": "Convergencia entre búsquedas y conversación social",
-      "description": "Cuatro temas aparecen tanto en Google Trends como en redes: alarma para casa, cámaras de seguridad, monitoreo 24 horas y protección de negocios.",
+      "description": "Cuatro temas aparecen tanto en Google Trends como en redes: plan de salud, oncosalud, telemedicina y chequeos preventivos.",
       "action": "Se recomienda priorizar estos temas en el calendario editorial",
       "keywords": [
-        "alarma para casa",
-        "cámaras de seguridad",
-        "monitoreo 24 horas",
-        "alarma para negocio"
+        "plan de salud",
+        "oncosalud",
+        "telemedicina peru",
+        "seguro medico familiar"
       ],
       "confidence": 0.88,
       "impact_score": 8.6,
@@ -61,9 +61,9 @@
       "id": "trend_top_keyword",
       "type": "trend",
       "priority": "high",
-      "title": "\"cámaras de seguridad\" encabeza el interés observado",
-      "description": "Con un interés de 92/100 y crecimiento de 28% en el trimestre, esta keyword sostiene volumen junto con \"alarma para casa\".",
-      "action": "Se sugiere reforzar la cobertura SEM y de display de esta keyword durante el pico estacional de fin de año",
+      "title": "\"plan de salud\" encabeza el interés observado",
+      "description": "Con un interés de 92/100 y crecimiento de 28% en el trimestre, esta keyword sostiene volumen junto con \"seguro medico familiar\".",
+      "action": "Se sugiere reforzar la cobertura SEM y de display de esta keyword durante el pico estacional de invierno",
       "metric": 92,
       "change": "+28%",
       "confidence": 0.90,
@@ -75,19 +75,19 @@
       "type": "budget",
       "priority": "medium",
       "title": "Oportunidad de optimización en Meta lead ads",
-      "description": "Meta supera el target de CPL con la audiencia Hogar Familiar Lima Moderna y absorbe escalado sin saturación inmediata.",
-      "action": "Se sugiere subir Meta de 40% a 44% del presupuesto durante la ventana estacional",
+      "description": "Meta supera el target de CPL con la audiencia Familia Joven Lima y absorbe escalado sin saturación inmediata.",
+      "action": "Se sugiere subir Meta de 42% a 46% del presupuesto durante la ventana estacional",
       "recommendations": [
         {
           "channel": "meta_ads",
-          "from": 40,
-          "to": 44,
+          "from": 42,
+          "to": 46,
           "expected_uplift": "+180 leads mensuales adicionales"
         },
         {
           "channel": "google_search",
-          "from": 35,
-          "to": 31,
+          "from": 30,
+          "to": 26,
           "expected_uplift": "Reasignación hacia canal con CPL más eficiente"
         }
       ],

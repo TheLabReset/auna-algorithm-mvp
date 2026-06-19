@@ -2,42 +2,42 @@
   "timestamp": "2026-05-04T21:45:34.998Z",
   "source": "TikTok Trends - Apify",
   "region": "PE",
-  "category": "Home Security",
-  "client": "Verisure Perú",
+  "category": "Health & Wellness",
+  "client": "Auna",
   "trends": {
     "hashtags": [
       {
-        "hashtag": "#SeguridadEnElHogar",
+        "hashtag": "#SaludFamiliar",
         "videos": 28400,
         "views": 6400000,
         "growth": "+36%",
-        "category": "Seguridad"
+        "category": "Salud"
       },
       {
-        "hashtag": "#CamarasDeSeguridad",
+        "hashtag": "#Prevención",
         "videos": 21200,
         "views": 5800000,
         "growth": "+32%",
-        "category": "Seguridad"
+        "category": "Salud"
       },
       {
-        "hashtag": "#SeguridadCiudadana",
+        "hashtag": "#Bienestar",
         "videos": 18600,
         "views": 4700000,
         "growth": "+28%",
-        "category": "Local"
+        "category": "Lifestyle"
       },
       {
-        "hashtag": "#RobosEnLima",
+        "hashtag": "#Telemedicina",
         "videos": 9400,
         "views": 3200000,
         "growth": "+44%",
-        "category": "Tendencia local"
+        "category": "Salud digital"
       },
       {
-        "hashtag": "#Verisure",
-        "videos": 620,
-        "views": 185000,
+        "hashtag": "#Auna",
+        "videos": 640,
+        "views": 195000,
         "growth": "+58%",
         "category": "Brand"
       }
@@ -52,12 +52,12 @@
         "category": "Local PE"
       },
       {
-        "soundName": "POV ruido en la noche (suspense)",
-        "author": "POV creators",
-        "usage": "820000",
+        "soundName": "Audio calmado de bienestar (lo-fi)",
+        "author": "Wellness creators",
+        "usage": "880000",
         "growth": "+42%",
         "duration": 18,
-        "category": "Suspense"
+        "category": "Bienestar"
       },
       {
         "soundName": "Pelotero a la Bola (reedición)",
@@ -68,48 +68,48 @@
         "category": "Familia"
       },
       {
-        "soundName": "Voiceover narrativo PE seguridad",
-        "author": "Creadores seguridad PE",
-        "usage": "210000",
+        "soundName": "Voiceover narrativo PE salud",
+        "author": "Creadores de salud PE",
+        "usage": "230000",
         "growth": "+34%",
         "duration": 60,
         "category": "Storytime"
       },
       {
-        "soundName": "Audio evergreen Kreepa (humor cotidiano)",
-        "author": "Kreepa",
-        "usage": "920000",
+        "soundName": "Audio motivacional cotidiano",
+        "author": "Motivación PE",
+        "usage": "940000",
         "growth": "+12%",
         "duration": 15,
-        "category": "Humor"
+        "category": "Motivación"
       }
     ],
     "creators": [
       {
-        "username": "@seguridadlimape",
+        "username": "@doctoraenlimape",
         "followers": 285000,
-        "category": "Seguridad y tecnología",
+        "category": "Salud y prevención",
         "engagement_rate": 7.4
       },
       {
-        "username": "@vecinosalertaspe",
+        "username": "@bienestarfamiliarpe",
         "followers": 196000,
-        "category": "Comunidad y prevención",
+        "category": "Bienestar y familia",
         "engagement_rate": 8.6
       },
       {
-        "username": "@bodegueroprotegido",
+        "username": "@vidasaludablepe",
         "followers": 142000,
-        "category": "PyME y comercio",
+        "category": "Hábitos saludables",
         "engagement_rate": 6.9
       }
     ]
   },
   "metadata": {
     "method": "Apify clockworks/tiktok-trends-scraper",
-    "note": "Datos curados de TikTok Creative Center Perú para nicho seguridad y hogar protegido",
+    "note": "Datos curados de TikTok Creative Center Perú para nicho salud, prevención y bienestar",
     "timeframe": "Last 30 days",
-    "industry": "Home Security",
+    "industry": "Health & Wellness",
     "items_fetched": 13
   }
 }

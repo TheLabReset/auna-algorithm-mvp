@@ -6,16 +6,16 @@
 // ============================================================================
 export const BRAND_CONFIG = {
   name: 'The Algorithm by Reset',
-  tagline: 'Verisure Security Intelligence Platform',
-  subtitle: 'Optimización de inversión digital para Verisure Perú en alarmas monitoreadas',
-  product: 'Campaña Verisure Perú 2026',
+  tagline: 'Auna Health Intelligence Platform',
+  subtitle: 'Optimización de inversión digital para Auna en afiliación a planes de salud',
+  product: 'Campaña Auna Perú 2026',
   market: 'Perú (foco Lima Metropolitana)',
-  client: 'Verisure Perú',
+  client: 'Auna',
   agency: 'Reset Agency',
   isTemplate: false,
   version: '1.0.0',
-  slogan: 'Protección residencial y empresarial con monitoreo continuo',
-  founded: 1988,
+  slogan: 'Una nueva forma de cuidar tu salud',
+  founded: 1989,
 };
 
 // ============================================================================
@@ -25,7 +25,7 @@ export const LAYER_CONFIG = {
   data: {
     id: 'data',
     name: 'Captura de Señales',
-    subtitle: 'Monitoreo en tiempo real del ecosistema digital del sector seguridad y alarmas',
+    subtitle: 'Monitoreo en tiempo real del ecosistema digital del sector salud y planes médicos',
     description: 'Búsqueda, Tendencia, Intención, Engagement',
     icon: 'Search',
     color: 'from-fitzone-orange to-fitzone-darkOrange',
@@ -33,7 +33,7 @@ export const LAYER_CONFIG = {
   decision: {
     id: 'decision',
     name: 'Inteligencia de Mercado',
-    subtitle: 'Insights automáticos para optimizar la captación de leads y el tráfico web',
+    subtitle: 'Insights automáticos para optimizar la captación de afiliaciones y el tráfico web',
     description: 'Análisis y definición de estrategia',
     icon: 'Target',
     color: 'from-fitzone-darkOrange to-fitzone-electric',
@@ -41,7 +41,7 @@ export const LAYER_CONFIG = {
   execution: {
     id: 'execution',
     name: 'Activación Estratégica',
-    subtitle: 'Distribución sugerida de presupuesto, zonas de cobertura y contenido',
+    subtitle: 'Distribución sugerida de presupuesto, red de sedes y contenido',
     description: 'Implementación en tiempo real',
     icon: 'Zap',
     color: 'from-fitzone-electric to-fitzone-lime',
@@ -49,7 +49,7 @@ export const LAYER_CONFIG = {
   optimization: {
     id: 'optimization',
     name: 'Performance & Optimización',
-    subtitle: 'Resultados de leads en tiempo real y ajustes propuestos',
+    subtitle: 'Resultados de afiliaciones en tiempo real y ajustes propuestos',
     description: 'Evaluación y redistribución',
     icon: 'TrendingUp',
     color: 'from-fitzone-lime to-fitzone-orange',
@@ -57,33 +57,33 @@ export const LAYER_CONFIG = {
 };
 
 // ============================================================================
-// KEY MESSAGES - 5 pilares de comunicación Verisure
+// KEY MESSAGES - 5 pilares de comunicación Auna
 // ============================================================================
 export const KEY_MESSAGES = {
-  monitoreo_continuo: {
-    title: 'Monitoreo desde Central propia',
-    message: 'La Central Receptora de Alarmas opera las 24 horas, los 7 días, con personal especializado',
-    description: 'Atención sostenida ante cualquier evento detectado',
+  red_integrada: {
+    title: 'Red integrada de salud',
+    message: 'Clínicas, centros médicos y especialistas conectados en una sola red de atención en Lima',
+    description: 'Continuidad del cuidado en cada etapa de la vida',
   },
-  doble_verificacion: {
-    title: 'Doble verificación por imagen y audio',
-    message: 'Antes de avisar a las autoridades se valida la intrusión por dos canales independientes',
-    description: 'Reduce el ruido por falsas alarmas',
+  prevencion_oncologica: {
+    title: 'Respaldo oncológico con Oncosalud',
+    message: 'Más de tres décadas de experiencia en prevención, detección temprana y tratamiento del cáncer',
+    description: 'Tranquilidad ante el diagnóstico más sensible para las familias',
   },
-  zerovision: {
-    title: 'ZeroVision como capa diferencial',
-    message: 'Al confirmarse intrusión se libera niebla densa que limita la visibilidad en segundos',
-    description: 'Tecnología propietaria orientada a interrumpir el robo en curso',
+  telemedicina: {
+    title: 'Atención digital con Dr. Auna',
+    message: 'Teleconsultas con médicos desde el celular, sin filas y con seguimiento en línea',
+    description: 'Acceso ágil a la salud sin depender de la presencialidad',
   },
-  respuesta_autoridades: {
-    title: 'Conexión con fuerzas de seguridad',
-    message: 'La Central coordina el aviso a la PNP y serenazgo del distrito ante un evento confirmado',
-    description: 'Articulación con autoridades locales',
+  cobertura_amplia: {
+    title: 'Acceso amplio sin carencia',
+    message: 'Cobertura en consultas, emergencias y especialidades disponible a las pocas horas de afiliarse',
+    description: 'Respaldo desde el primer momento, sin largas esperas',
   },
-  control_movil: {
-    title: 'Control desde la app My Verisure',
-    message: 'Activación, desactivación y consulta de estado desde el celular, con historial de eventos',
-    description: 'Gestión del sistema sin depender del teclado físico',
+  experiencia_humana: {
+    title: 'Calidad Auna, cuidado cercano',
+    message: 'Equipos de primer nivel con una experiencia centrada en la persona y su tiempo',
+    description: 'Confianza y trato humano en cada punto de contacto',
   },
 };
 
@@ -94,12 +94,12 @@ export const DATA_SOURCES_CONFIG = {
   googleTrends: {
     enabled: true,
     name: 'Google Trends',
-    description: 'Tendencias de búsqueda de alarmas, cámaras y seguridad residencial en tiempo real',
+    description: 'Tendencias de búsqueda de planes de salud, clínicas y seguros médicos en tiempo real',
     icon: 'TrendingUp',
     color: 'text-fitzone-electric',
     bgColor: 'bg-fitzone-slate',
     region: 'PE',
-    category: 'Home & Garden > Home Security',
+    category: 'Health > Health Insurance',
     interval: 'hourly',
     status: 'active',
     geo: ['Lima', 'Callao', 'Lima Norte', 'Lima Sur'],
@@ -107,7 +107,7 @@ export const DATA_SOURCES_CONFIG = {
   tiktok: {
     enabled: true,
     name: 'TikTok',
-    description: 'Contenido viral de seguridad ciudadana, hogar protegido y testimonios',
+    description: 'Contenido viral de prevención, bienestar y testimonios de pacientes',
     icon: 'Video',
     color: 'text-fitzone-lime',
     bgColor: 'bg-fitzone-slate',
@@ -117,7 +117,7 @@ export const DATA_SOURCES_CONFIG = {
   meta: {
     enabled: true,
     name: 'Meta Platforms',
-    description: 'Facebook e Instagram insights del sector seguridad para hogar y negocio',
+    description: 'Facebook e Instagram insights del sector salud para familias y prevención',
     icon: 'Share2',
     color: 'text-fitzone-electric',
     bgColor: 'bg-fitzone-slate',
@@ -127,7 +127,7 @@ export const DATA_SOURCES_CONFIG = {
   youtube: {
     enabled: true,
     name: 'YouTube',
-    description: 'Reseñas, demos y testimoniales de sistemas de alarma y videovigilancia',
+    description: 'Testimonios de pacientes, charlas médicas y contenido de prevención y bienestar',
     icon: 'Youtube',
     color: 'text-fitzone-orange',
     bgColor: 'bg-fitzone-slate',
@@ -136,17 +136,17 @@ export const DATA_SOURCES_CONFIG = {
   sector: {
     enabled: true,
     name: 'Portales del Sector',
-    description: 'INEI, SUCAMEC, IPSOS Observatorio del Crimen y reportes sectoriales de seguridad',
+    description: 'INEI, SUSALUD, MINSA y reportes sectoriales de salud privada y aseguramiento',
     icon: 'Globe',
     color: 'text-fitzone-lime',
     bgColor: 'bg-fitzone-slate',
-    sources: ['INEI ENAPRES', 'SUCAMEC', 'IPSOS Observatorio del Crimen', 'APEIM'],
+    sources: ['INEI ENAHO', 'SUSALUD', 'MINSA', 'APEIM'],
     status: 'active',
   },
   ga4: {
     enabled: false,
     name: 'Google Analytics 4',
-    description: 'Tráfico web y consultas de cotización en verisure.pe',
+    description: 'Tráfico web y solicitudes de afiliación en auna.org/pe',
     icon: 'BarChart3',
     color: 'text-fitzone-orange',
     bgColor: 'bg-fitzone-slate',
@@ -164,8 +164,8 @@ export const CHANNELS_CONFIG = {
     icon: 'Share2',
     color: 'text-fitzone-electric',
     bgColor: 'bg-fitzone-slate',
-    primary_kpi: 'Leads y tráfico web',
-    description: 'Facebook e Instagram con lead ads y Reels testimoniales',
+    primary_kpi: 'Afiliaciones y tráfico web',
+    description: 'Facebook e Instagram con lead ads y Reels de prevención y bienestar',
     subchannels: ['Lead campaigns', 'Click to WhatsApp', 'Reels Ads'],
   },
   google_search: {
@@ -174,7 +174,7 @@ export const CHANNELS_CONFIG = {
     color: 'text-fitzone-lime',
     bgColor: 'bg-fitzone-slate',
     primary_kpi: 'Leads de alta intención',
-    description: 'Campañas brand y categoría con keywords de seguridad y alarmas',
+    description: 'Campañas brand y categoría con keywords de planes de salud y clínicas',
   },
   google_display: {
     name: 'Google Display',
@@ -190,34 +190,32 @@ export const CHANNELS_CONFIG = {
     color: 'text-fitzone-orange',
     bgColor: 'bg-fitzone-slate',
     primary_kpi: 'Awareness y consideración',
-    description: 'TrueView for Action y Bumper Ads con piezas testimoniales',
+    description: 'TrueView for Action y Bumper Ads con piezas de testimonios y prevención',
   },
   tiktok_ads: {
     name: 'TikTok Ads',
     icon: 'Video',
     color: 'text-fitzone-lime',
     bgColor: 'bg-fitzone-slate',
-    primary_kpi: 'Alcance segmento 30 a 45',
-    description: 'Spark Ads y formato testimonial con creadores del nicho hogar',
+    primary_kpi: 'Alcance segmento 28 a 45',
+    description: 'Spark Ads y formato testimonial con creadores de bienestar y salud',
   },
 };
 
 // ============================================================================
-// SEDES - Zonas de cobertura de Verisure en Lima Metropolitana y Callao
-// (reinterpretado: Verisure opera 100% remoto, las "sedes" son agrupaciones
-// de distritos donde se entrega el servicio de monitoreo y soporte técnico)
+// SEDES - Red de sedes y centros de Auna en Lima Metropolitana y Callao
+// (clínicas, clínicas oncológicas Oncosalud y centros ambulatorios)
 // ============================================================================
 export const SEDES_CONFIG = [
-  { id: 1, nombre: 'Zona Lima Top', distrito: 'Miraflores, San Isidro, Barranco', nse: 'A', size: 'Premium', type: 'Cobertura residencial' },
-  { id: 2, nombre: 'Zona Lima Moderna Este', distrito: 'Surco, La Molina, San Borja, Surquillo', nse: 'A/B', size: 'Premium', type: 'Cobertura residencial' },
-  { id: 3, nombre: 'Zona Lima Moderna Norte', distrito: 'Magdalena, Jesús María, Pueblo Libre, San Miguel, Lince', nse: 'A/B', size: 'Premium', type: 'Cobertura residencial' },
-  { id: 4, nombre: 'Zona Lima Norte', distrito: 'Los Olivos, San Martín de Porres, Independencia, Comas', nse: 'B/C+', size: 'Estándar', type: 'Cobertura mixta' },
-  { id: 5, nombre: 'Zona Lima Este', distrito: 'San Juan de Lurigancho, Ate, Santa Anita', nse: 'B/C+', size: 'Estándar', type: 'Cobertura mixta' },
-  { id: 6, nombre: 'Zona Lima Sur', distrito: 'Chorrillos, Villa El Salvador, Lurín, San Juan de Miraflores', nse: 'B/C+', size: 'Estándar', type: 'Cobertura mixta' },
-  { id: 7, nombre: 'Zona Lima Centro', distrito: 'Cercado de Lima, Breña, La Victoria', nse: 'B/C', size: 'Estándar', type: 'Cobertura mixta' },
-  { id: 8, nombre: 'Zona Callao', distrito: 'Callao, Bellavista, La Perla, Carmen de la Legua', nse: 'B/C', size: 'Estándar', type: 'Cobertura mixta' },
-  { id: 9, nombre: 'Eje Comercial Gamarra', distrito: 'La Victoria (eje Gamarra)', nse: 'C', size: 'Estándar', type: 'Cobertura comercial' },
-  { id: 10, nombre: 'Eje Sur Balnearios', distrito: 'Asia, Punta Hermosa, San Bartolo, Cerro Azul', nse: 'A', size: 'Premium', type: 'Cobertura estacional' },
+  { id: 1, nombre: 'Clínica Delgado Auna', distrito: 'Miraflores', nse: 'A', size: 'Insignia', type: 'Clínica alta complejidad' },
+  { id: 2, nombre: 'Clínica Auna Bellavista', distrito: 'Bellavista (Callao)', nse: 'B', size: 'Mayor', type: 'Clínica multiespecialidad' },
+  { id: 3, nombre: 'Auna Guardia Civil', distrito: 'San Borja', nse: 'A/B', size: 'Mayor', type: 'Clínica multiespecialidad' },
+  { id: 4, nombre: 'Oncosalud San Borja', distrito: 'San Borja', nse: 'A/B', size: 'Especializada', type: 'Clínica oncológica' },
+  { id: 5, nombre: 'Oncosalud San Isidro', distrito: 'San Isidro', nse: 'A', size: 'Especializada', type: 'Clínica oncológica' },
+  { id: 6, nombre: 'Centro de Bienestar Auna', distrito: 'Miraflores', nse: 'A/B', size: 'Ambulatorio', type: 'Centro preventivo' },
+  { id: 7, nombre: 'Centro de Endocrinología y Metabolismo', distrito: 'Miraflores', nse: 'A/B', size: 'Ambulatorio', type: 'Centro especializado' },
+  { id: 8, nombre: 'Red Oncológica Detección Temprana', distrito: 'Miraflores', nse: 'A/B', size: 'Ambulatorio', type: 'Centro de prevención' },
+  { id: 9, nombre: 'Radioncología Auna', distrito: 'San Isidro', nse: 'A', size: 'Especializada', type: 'Centro de radioterapia' },
 ];
 
 // ============================================================================
@@ -225,130 +223,130 @@ export const SEDES_CONFIG = [
 // ============================================================================
 export const TARGET_AUDIENCES = [
   {
-    id: 'hogar_familiar_lima_moderna',
-    name: 'Hogar Familiar Lima Moderna',
-    description: '35 a 55 años, NSE A/B, distritos de Lima Top y Lima Moderna, decisión en pareja',
-    size: '~480.000',
-    age_range: '35 a 55',
+    id: 'familia_joven_lima',
+    name: 'Familia Joven Lima',
+    description: '28 a 42 años, NSE B/C+, jefas y jefes de hogar con hijos pequeños en Lima Moderna, decisión en pareja',
+    size: '~520.000',
+    age_range: '28 a 42',
     priority: 'high',
     segments: [
       {
-        name: 'Padres con hijos en edad escolar',
-        size: '~290.000',
-        age: '35 a 45',
-        characteristics: ['Detonante por robo en la cuadra o viajes', 'Búsqueda iniciada por la madre, cierre en pareja', 'Sensibles al servicio cercano y la doble verificación'],
+        name: 'Padres primerizos que se aseguran por primera vez',
+        size: '~300.000',
+        age: '28 a 36',
+        characteristics: ['Detonante por maternidad o nacimiento de un hijo', 'Búsqueda iniciada por la madre, cierre en pareja', 'Sensibles a pediatría, maternidad y emergencias'],
       },
       {
-        name: 'Adultos consolidados con vivienda propia',
-        size: '~190.000',
-        age: '46 a 55',
-        characteristics: ['Buscan tranquilidad y respaldo ante imprevistos', 'Valoran la trayectoria de la marca', 'Influenciados por referidos del condominio'],
+        name: 'Familias consolidadas que buscan cobertura amplia',
+        size: '~220.000',
+        age: '37 a 42',
+        characteristics: ['Buscan respaldo ante imprevistos médicos', 'Valoran la red de clínicas y la calidad Auna', 'Influenciados por referidos y reseñas en línea'],
       },
     ],
-    interests: ['Crianza y familia', 'Hogar inteligente', 'Viajes', 'Seguridad ciudadana'],
-    message: 'Protección continua para la familia con verificación por imagen y audio antes de avisar a las autoridades',
+    interests: ['Crianza y familia', 'Bienestar y prevención', 'Telemedicina', 'Cuidado de la salud'],
+    message: 'Cobertura amplia para toda la familia con acceso a la red de clínicas Auna y atención digital con Dr. Auna',
     channels: {
-      'Meta Ads': 42,
-      'Google Search': 33,
-      'YouTube': 15,
-      'TikTok Ads': 10,
+      'Meta Ads': 45,
+      'Google Search': 30,
+      'YouTube': 14,
+      'TikTok Ads': 11,
     },
-    engagement_rate: 3.2,
-    cpl_target: 22,
+    engagement_rate: 3.4,
+    cpl_target: 7,
     conversion_funnel: {
-      alcance: 2000000,
-      visitas_landing: 30000,
-      formularios: 950,
+      alcance: 4400000,
+      visitas_landing: 66000,
+      formularios: 2700,
       trials: 0,
-      miembros: 75,
+      miembros: 320,
     },
   },
   {
-    id: 'negocio_pyme_lima',
-    name: 'Negocio PyME Lima',
-    description: '32 a 58 años, dueños de bodegas, farmacias, restaurantes y oficinas en Lima Norte, Este y comercial',
-    size: '~310.000',
-    age_range: '32 a 58',
+    id: 'adulto_prevencion_lima',
+    name: 'Adulto Prevención Lima',
+    description: '45 a 65+ años, NSE A/B, distritos de Lima Top, foco en prevención oncológica y planes para la familia',
+    size: '~360.000',
+    age_range: '45 a 65+',
     priority: 'medium',
     segments: [
       {
-        name: 'Dueños de comercio en zonas de alta incidencia',
-        size: '~190.000',
-        age: '32 a 45',
-        characteristics: ['Detonante por extorsión o asalto cercano', 'Decisión rápida después del evento', 'Sensibles al costo de instalación inicial'],
+        name: 'Adultos enfocados en prevención y chequeos',
+        size: '~210.000',
+        age: '45 a 58',
+        characteristics: ['Detonante por antecedentes familiares o un chequeo', 'Decisión informada y comparativa', 'Sensibles a prevención oncológica con Oncosalud'],
       },
       {
-        name: 'Comercio establecido y oficinas',
-        size: '~120.000',
-        age: '46 a 58',
-        characteristics: ['Buscan continuidad operativa', 'Evalúan integraciones con cámaras y control de accesos', 'Influenciados por gremios y asociaciones de bodegueros'],
+        name: 'Decisores que afilian a sus padres',
+        size: '~150.000',
+        age: '59 a 65+',
+        characteristics: ['Buscan tranquilidad para sus padres', 'Valoran trayectoria y respaldo oncológico', 'Influenciados por el médico de cabecera y referidos'],
       },
     ],
-    interests: ['Emprendimiento PyME', 'Cámaras y videovigilancia', 'Asociaciones de bodegueros', 'Continuidad operativa'],
-    message: 'Protección del negocio con monitoreo continuo, verificación por imagen y respuesta articulada con las autoridades',
+    interests: ['Prevención y chequeos', 'Oncología y salud', 'Planes para la familia', 'Calidad de vida'],
+    message: 'Respaldo oncológico con Oncosalud y chequeos preventivos en una red integrada de especialistas',
     channels: {
-      'Google Search': 45,
-      'Meta Ads': 30,
-      'TikTok Ads': 15,
-      'YouTube': 10,
+      'Meta Ads': 38,
+      'Google Search': 37,
+      'YouTube': 15,
+      'TikTok Ads': 10,
     },
-    engagement_rate: 2.9,
-    cpl_target: 18,
+    engagement_rate: 2.8,
+    cpl_target: 9,
     conversion_funnel: {
-      alcance: 800000,
-      visitas_landing: 14000,
-      formularios: 550,
+      alcance: 2800000,
+      visitas_landing: 38000,
+      formularios: 1800,
       trials: 0,
-      miembros: 45,
+      miembros: 220,
     },
   },
 ];
 
 // ============================================================================
-// TIMING - Mejores momentos para pauta (sector seguridad Lima)
+// TIMING - Mejores momentos para pauta (sector salud Lima)
 // ============================================================================
 export const OPTIMAL_TIMING = {
   dayparts: [
-    { name: 'Mañana', hours: '7:00 a 10:00', performance: 'medium', multiplier: 1.0, audience: 'Salida laboral, exposición móvil baja' },
-    { name: 'Mediodía', hours: '12:00 a 14:00', performance: 'high', multiplier: 1.3, audience: 'Pausa laboral, consumo móvil' },
-    { name: 'Tarde noche', hours: '18:00 a 22:00', performance: 'very_high', multiplier: 1.8, audience: 'Hogar conectado, noticias en TV, planificación de compra' },
-    { name: 'Madrugada', hours: '22:00 a 00:00', performance: 'high', multiplier: 1.2, audience: 'Insomnio asociado a inseguridad, picos de búsqueda' },
+    { name: 'Mañana', hours: '7:00 a 10:00', performance: 'medium', multiplier: 1.1, audience: 'Inicio de jornada, búsqueda de citas y consultas' },
+    { name: 'Mediodía', hours: '12:00 a 14:00', performance: 'high', multiplier: 1.3, audience: 'Pausa laboral, consumo móvil y comparación de planes' },
+    { name: 'Tarde noche', hours: '18:00 a 22:00', performance: 'very_high', multiplier: 1.8, audience: 'Hogar conectado, decisión familiar de afiliación' },
+    { name: 'Madrugada', hours: '22:00 a 00:00', performance: 'medium', multiplier: 1.1, audience: 'Consultas de salud y dudas de cobertura antes de dormir' },
   ],
   weekdays: [
-    { name: 'Lunes', performance: 'medium', recommended: true, note: 'Continuación de consultas del fin de semana' },
-    { name: 'Martes', performance: 'high', recommended: true, note: 'Picos de tráfico web del sector' },
+    { name: 'Lunes', performance: 'high', recommended: true, note: 'Retoma de consultas y decisiones de salud del fin de semana' },
+    { name: 'Martes', performance: 'high', recommended: true, note: 'Picos de tráfico web del sector salud' },
     { name: 'Miércoles', performance: 'high', recommended: true, note: 'Engagement sostenido a media semana' },
     { name: 'Jueves', performance: 'very_high', recommended: true, note: 'Alta consideración antes del fin de semana' },
-    { name: 'Viernes', performance: 'very_high', recommended: true, note: 'Planificación de viajes y seguridad del hogar' },
-    { name: 'Sábado', performance: 'high', recommended: true, note: 'Consumo familiar y comparación' },
-    { name: 'Domingo', performance: 'medium', recommended: true, note: 'Investigación y decisión final' },
+    { name: 'Viernes', performance: 'medium', recommended: true, note: 'Cierre de semana, baja relativa en decisiones de afiliación' },
+    { name: 'Sábado', performance: 'high', recommended: true, note: 'Consumo familiar y comparación de planes' },
+    { name: 'Domingo', performance: 'very_high', recommended: true, note: 'Investigación y decisión familiar de afiliación' },
   ],
   seasonality: [
-    { month: 'Enero', demand: 'very_high', note: 'Vacaciones de verano, hogares ausentes, búsqueda activa' },
-    { month: 'Febrero', demand: 'high', note: 'Vuelta a clases, ajuste de rutinas y seguridad familiar' },
-    { month: 'Marzo', demand: 'high', note: 'Estabilización del año, picos por noticias de inseguridad' },
-    { month: 'Abril', demand: 'medium', note: 'Mes intermedio, valle relativo' },
-    { month: 'Mayo', demand: 'medium', note: 'Demanda sostenida sin picos estacionales' },
-    { month: 'Junio', demand: 'medium', note: 'Eventos deportivos, exposición prolongada en hogar' },
-    { month: 'Julio', demand: 'high', note: 'Fiestas Patrias y feriados largos, hogares ausentes' },
-    { month: 'Agosto', demand: 'low', note: 'Estabilización tras Fiestas Patrias' },
-    { month: 'Septiembre', demand: 'medium', note: 'Recuperación previa a campañas de Q4' },
-    { month: 'Octubre', demand: 'medium', note: 'Calentamiento previo al pico de fin de año' },
-    { month: 'Noviembre', demand: 'very_high', note: 'Inicio del pico anual, refuerzo previo a Navidad' },
-    { month: 'Diciembre', demand: 'very_high', note: 'Pico máximo: viajes de fin de año y aumento de incidencia delictiva' },
+    { month: 'Enero', demand: 'very_high', note: 'Propósitos de año y gratificación de diciembre, alta intención de afiliación' },
+    { month: 'Febrero', demand: 'medium', note: 'Mes de verano, valle relativo tras el pico de enero' },
+    { month: 'Marzo', demand: 'high', note: 'Vuelta a la rutina y aseguramiento familiar tras vacaciones' },
+    { month: 'Abril', demand: 'medium', note: 'Demanda sostenida sin picos estacionales' },
+    { month: 'Mayo', demand: 'high', note: 'Inicio del invierno, aumento de enfermedades respiratorias' },
+    { month: 'Junio', demand: 'very_high', note: 'Campañas de vacunación y pico respiratorio, alta sensibilidad a la prevención' },
+    { month: 'Julio', demand: 'very_high', note: 'Pico de invierno sumado a la gratificación de julio' },
+    { month: 'Agosto', demand: 'high', note: 'Continuidad de la demanda por enfermedades respiratorias' },
+    { month: 'Septiembre', demand: 'medium', note: 'Estabilización tras el invierno' },
+    { month: 'Octubre', demand: 'medium', note: 'Demanda sostenida, refuerzo de prevención' },
+    { month: 'Noviembre', demand: 'high', note: 'Preparación de cierre de año y chequeos preventivos' },
+    { month: 'Diciembre', demand: 'medium', note: 'Estacionalidad comercial, foco en propósitos para el año siguiente' },
   ],
 };
 
 // ============================================================================
-// SERVICIOS - Productos y servicios Verisure monitoreados (6 entradas)
+// SERVICIOS - Líneas de afiliación Auna monitoreadas (6 entradas)
 // ============================================================================
 export const SERVICIOS_CONFIG = [
-  { id: 1, nombre: 'Alarma Residencial Esencial', revenue_pct: 30, cpl_target: 22, conversion: 5.2 },
-  { id: 2, nombre: 'Alarma Residencial Plus con cámaras', revenue_pct: 22, cpl_target: 24, conversion: 4.8 },
-  { id: 3, nombre: 'ZeroVision Residencial', revenue_pct: 14, cpl_target: 26, conversion: 4.2 },
-  { id: 4, nombre: 'Alarma para Negocio PyME', revenue_pct: 18, cpl_target: 18, conversion: 6.5 },
-  { id: 5, nombre: 'Cámaras de Videovigilancia', revenue_pct: 8, cpl_target: 19, conversion: 5.8 },
-  { id: 6, nombre: 'Guardián Verisure con botón SOS', revenue_pct: 8, cpl_target: 16, conversion: 7.0 },
+  { id: 1, nombre: 'Planes Auna Salud', revenue_pct: 28, cpl_target: 8, conversion: 6.2 },
+  { id: 2, nombre: 'Oncosalud Planes Oncológicos', revenue_pct: 26, cpl_target: 9, conversion: 5.8 },
+  { id: 3, nombre: 'Dr. Auna Telemedicina', revenue_pct: 12, cpl_target: 5, conversion: 8.5 },
+  { id: 4, nombre: 'Chequeos Preventivos y Bienestar', revenue_pct: 14, cpl_target: 7, conversion: 7.0 },
+  { id: 5, nombre: 'Maternidad y Auna Mujer', revenue_pct: 12, cpl_target: 8, conversion: 6.5 },
+  { id: 6, nombre: 'Consultas y Emergencias 24h', revenue_pct: 8, cpl_target: 7, conversion: 7.4 },
 ];
 
 // ============================================================================
@@ -381,9 +379,9 @@ export const METRIC_CARDS_CONFIG = [
   },
   {
     id: 'opportunity',
-    title: 'Score de Oportunidad Verisure',
-    description: 'Índice de oportunidad de captación en el sector seguridad',
-    icon: 'Shield',
+    title: 'Score de Oportunidad Auna',
+    description: 'Índice de oportunidad de afiliación en el sector salud',
+    icon: 'HeartPulse',
     color: 'fitzone-orange',
     gradient: 'from-fitzone-orange to-fitzone-lime',
   },
@@ -396,17 +394,17 @@ export const CRM_CONFIG = {
   enabled: false,
   api_key: null,
   cpl_thresholds: {
-    hogar_familiar_lima_moderna: {
-      cpl_target: 22,
-      cpl_alert: 32,
-      cpl_pause: 45,
-      max_cpl: 35,
+    familia_joven_lima: {
+      cpl_target: 7,
+      cpl_alert: 11,
+      cpl_pause: 16,
+      max_cpl: 13,
     },
-    negocio_pyme_lima: {
-      cpl_target: 18,
-      cpl_alert: 26,
-      cpl_pause: 38,
-      max_cpl: 30,
+    adulto_prevencion_lima: {
+      cpl_target: 9,
+      cpl_alert: 14,
+      cpl_pause: 19,
+      max_cpl: 16,
     },
   },
   conversion_tracking: {
@@ -414,7 +412,7 @@ export const CRM_CONFIG = {
     interactions: true,
     landing_page_visits: true,
     leads_formularios: true,
-    instalaciones: true,
+    afiliaciones: true,
   },
   alerts: {
     email: true,
@@ -427,7 +425,7 @@ export const CRM_CONFIG = {
 // UI TEXT - Textos de interfaz
 // ============================================================================
 export const UI_TEXT = {
-  loading: 'Cargando Verisure Algorithm...',
+  loading: 'Cargando Auna Algorithm...',
   lastUpdate: 'Última actualización',
   systemActive: 'Sistema activo',
   noData: 'No hay datos disponibles',
@@ -435,7 +433,7 @@ export const UI_TEXT = {
   retry: 'Reintentar',
 
   footer: {
-    copyright: '2026 Verisure Algorithm. Protección residencial y empresarial con monitoreo continuo',
+    copyright: '2026 Auna Algorithm. Una nueva forma de cuidar tu salud',
     version: 'v1.0.0',
   },
 

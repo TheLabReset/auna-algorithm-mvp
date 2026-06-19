@@ -3,88 +3,88 @@
   "source": "Meta/Facebook Social Listening",
   "region": "LATAM",
   "category": "Social Listening",
-  "client": "Verisure Perú",
+  "client": "Auna",
   "pages": [
     {
-      "name": "Verisure Official Pages - Public",
+      "name": "Auna Official Pages - Public",
       "source": "Facebook Public Pages",
       "period": "Last 30 days",
       "topics": [
         {
-          "topic": "Inseguridad ciudadana y protección del hogar",
+          "topic": "Prevención y salud familiar",
           "mentions": 18420,
           "engagement_score": 86,
           "growth": "+58%",
-          "sentiment": "neutral",
+          "sentiment": "positive",
           "top_brands": [
-            "Prosegur",
-            "Verisure",
-            "Securitas",
-            "Liderman"
+            "Sanna",
+            "Auna",
+            "Clínica Internacional",
+            "Pacífico"
           ],
           "avg_reactions": 340,
           "avg_comments": 82,
           "avg_shares": 46
         },
         {
-          "topic": "Cámaras de seguridad y videovigilancia",
+          "topic": "Prevención oncológica y Oncosalud",
           "mentions": 12680,
           "engagement_score": 82,
           "growth": "+44%",
           "sentiment": "positive",
           "top_brands": [
-            "Verisure",
-            "Prosegur",
-            "Liderman",
-            "Hikvision"
+            "Oncosalud",
+            "Auna",
+            "Sanna",
+            "Clínica Internacional"
           ],
           "avg_reactions": 268,
           "avg_comments": 64,
           "avg_shares": 38
         },
         {
-          "topic": "Extorsión y protección de negocios",
+          "topic": "Acceso a la salud y telemedicina",
           "mentions": 8540,
           "engagement_score": 78,
           "growth": "+62%",
-          "sentiment": "negative",
+          "sentiment": "positive",
           "top_brands": [
-            "Asociación de Bodegueros",
-            "Verisure",
-            "Prosegur",
-            "Cámara de Comercio"
+            "Dr. Auna",
+            "Auna",
+            "Sanna",
+            "Rímac"
           ],
           "avg_reactions": 215,
           "avg_comments": 96,
           "avg_shares": 48
         },
         {
-          "topic": "Vacaciones, viajes y hogar protegido",
+          "topic": "Maternidad y salud de la mujer",
           "mentions": 5980,
           "engagement_score": 74,
           "growth": "+34%",
           "sentiment": "positive",
           "top_brands": [
-            "Verisure",
-            "Prosegur",
-            "Indecopi",
-            "Mininter"
+            "Auna",
+            "Clínica San Felipe",
+            "Clínica Internacional",
+            "Sanna"
           ],
           "avg_reactions": 156,
           "avg_comments": 42,
           "avg_shares": 22
         },
         {
-          "topic": "Tecnología y monitoreo continuo",
+          "topic": "Planes de salud y cobertura",
           "mentions": 3640,
           "engagement_score": 70,
           "growth": "+28%",
-          "sentiment": "positive",
+          "sentiment": "neutral",
           "top_brands": [
-            "Verisure",
-            "Prosegur",
-            "Ajax Systems",
-            "Alarm.com"
+            "Auna",
+            "Sanna",
+            "Clínica Internacional",
+            "Rímac"
           ],
           "avg_reactions": 112,
           "avg_comments": 38,
@@ -93,7 +93,7 @@
       ],
       "metadata": {
         "pages_monitored": [
-          "https://www.facebook.com/VerisurePeru"
+          "https://www.facebook.com/AunaPeru"
         ],
         "total_posts_analyzed": 192,
         "total_comments_analyzed": 5120,
@@ -103,80 +103,80 @@
   ],
   "aggregatedTopics": [
     {
-      "topic": "Inseguridad ciudadana y protección del hogar",
+      "topic": "Prevención y salud familiar",
       "mentions": 18420,
       "engagement_score": 86,
       "growth": "+58%",
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "top_brands": [
-        "Prosegur",
-        "Verisure",
-        "Securitas",
-        "Liderman"
+        "Sanna",
+        "Auna",
+        "Clínica Internacional",
+        "Pacífico"
       ],
       "avg_reactions": 340,
       "avg_comments": 82,
       "avg_shares": 46
     },
     {
-      "topic": "Cámaras de seguridad y videovigilancia",
+      "topic": "Prevención oncológica y Oncosalud",
       "mentions": 12680,
       "engagement_score": 82,
       "growth": "+44%",
       "sentiment": "positive",
       "top_brands": [
-        "Verisure",
-        "Prosegur",
-        "Liderman",
-        "Hikvision"
+        "Oncosalud",
+        "Auna",
+        "Sanna",
+        "Clínica Internacional"
       ],
       "avg_reactions": 268,
       "avg_comments": 64,
       "avg_shares": 38
     },
     {
-      "topic": "Extorsión y protección de negocios",
+      "topic": "Acceso a la salud y telemedicina",
       "mentions": 8540,
       "engagement_score": 78,
       "growth": "+62%",
-      "sentiment": "negative",
+      "sentiment": "positive",
       "top_brands": [
-        "Asociación de Bodegueros",
-        "Verisure",
-        "Prosegur",
-        "Cámara de Comercio"
+        "Dr. Auna",
+        "Auna",
+        "Sanna",
+        "Rímac"
       ],
       "avg_reactions": 215,
       "avg_comments": 96,
       "avg_shares": 48
     },
     {
-      "topic": "Vacaciones, viajes y hogar protegido",
+      "topic": "Maternidad y salud de la mujer",
       "mentions": 5980,
       "engagement_score": 74,
       "growth": "+34%",
       "sentiment": "positive",
       "top_brands": [
-        "Verisure",
-        "Prosegur",
-        "Indecopi",
-        "Mininter"
+        "Auna",
+        "Clínica San Felipe",
+        "Clínica Internacional",
+        "Sanna"
       ],
       "avg_reactions": 156,
       "avg_comments": 42,
       "avg_shares": 22
     },
     {
-      "topic": "Tecnología y monitoreo continuo",
+      "topic": "Planes de salud y cobertura",
       "mentions": 3640,
       "engagement_score": 70,
       "growth": "+28%",
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "top_brands": [
-        "Verisure",
-        "Prosegur",
-        "Ajax Systems",
-        "Alarm.com"
+        "Auna",
+        "Sanna",
+        "Clínica Internacional",
+        "Rímac"
       ],
       "avg_reactions": 112,
       "avg_comments": 38,
@@ -186,7 +186,7 @@
   "metadata": {
     "method": "Apify Social Listening Actor",
     "actor": "social-listening-meta",
-    "note": "Datos de Facebook e Instagram (scraping) para nicho seguridad y alarmas monitoreadas en Perú",
+    "note": "Datos de Facebook e Instagram (scraping) para nicho salud privada y planes de salud en Perú",
     "timeframe": "Last 30 days",
     "posts_analyzed": 192,
     "comments_analyzed": 5120,

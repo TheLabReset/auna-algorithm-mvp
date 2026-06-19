@@ -7,40 +7,41 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Verisure Brand Colors — Rojo Verisure sobre dark cool
+        // Auna Brand Colors — Teal y lima Auna sobre tema CLARO
+        // (nombres de tokens históricos; solo cambian los valores hex)
         fitzone: {
-          // Primarios — Rojo Verisure
-          purple: '#ED002F',        // Rojo Verisure principal (accent)
-          darkPurple: '#B30024',    // Rojo Verisure hover (≥4,5:1 sobre blanco)
-          lightPurple: '#FF5C7A',   // Rojo claro / tint sobre fondos oscuros
+          // Primarios — Teal Auna
+          purple: '#0096AD',        // Teal Auna principal (accent): bordes, fills, gráficos
+          darkPurple: '#007A8C',    // Teal oscuro: botones/headers con texto blanco (≥4,5:1) y hovers
+          lightPurple: '#006B7A',   // Teal oscuro para texto sobre tints claros del accent
 
-          // Secundarios — Dark cool neutral (security/trust feel)
-          charcoal: '#0B0E16',      // Fondo de página
-          slate: '#141826',         // Cards
-          darkSlate: '#050810',     // Contraste extra
+          // Superficies — Tema claro (navy para heros/header/texto)
+          charcoal: '#0D1436',      // Navy Auna: texto principal + heros/header/footer oscuros
+          slate: '#FFFFFF',         // Fondo de tarjetas (blanco)
+          darkSlate: '#F5F7FA',     // Fondo de página + superficies/tracks claras
 
           // Acentos tech/datos
-          cyan: '#06B6D4',          // Cyan (datos, tech)
-          electric: '#22D3EE',      // Cyan brillante (gráficos)
+          cyan: '#00B0CA',          // Cian brillante Auna (datos)
+          electric: '#33C3D9',      // Cian secundario (gráficos)
 
           // Éxito/Positivo
-          emerald: '#10B981',       // Esmeralda (éxito, crecimiento)
-          green: '#22C55E',         // Verde (positivo)
-          lime: '#84CC16',          // Lima (positivo secundario)
+          emerald: '#008428',       // Verde éxito Auna
+          green: '#22A745',         // Verde (positivo)
+          lime: '#C2DF0A',          // Lima Auna (acento secundario)
 
           // Alerta/Advertencia
-          red: '#DC2626',           // Rojo alerta semantic (oscuro, distinto del brand #ED002F)
-          amber: '#F59E0B',         // Ámbar warning / CTA secundario
+          red: '#E42525',           // Rojo alerta Auna
+          amber: '#FF6900',         // Naranja Auna warning / CTA warm
 
-          // Alias accent
-          orange: '#ED002F',        // Acento CTA secundario (= accent)
-          darkOrange: '#B30024',    // Hover acento secundario
+          // Alias accent warm
+          orange: '#FF6900',        // Acento CTA warm secundario (naranja Auna)
+          darkOrange: '#CC5400',    // Hover acento warm
 
-          // Neutros
+          // Neutros — invertidos para tema claro
           white: '#FFFFFF',
-          lightGray: '#E2E8F0',     // Texto claro sobre dark
-          textGray: '#94A3B8',      // Texto muted (≥4,5:1 sobre slate/charcoal)
-          mediumGray: '#475569',    // Decorativo
+          lightGray: '#475569',     // Texto sobre claro (slate gris medio-oscuro)
+          textGray: '#5B6472',      // Texto muted (≥4,5:1 sobre blanco/#F5F7FA)
+          mediumGray: '#A7AFBE',    // Decorativo / bordes claros
         },
         // Colores oficiales de plataformas — NO modificar
         platform: {
@@ -52,30 +53,30 @@ export default {
           instagram:  '#E4405F',    // Instagram oficial
         },
         // Semantic colors
-        success: '#10B981',
-        warning: '#F59E0B',
-        error: '#DC2626',
-        info: '#06B6D4',
+        success: '#008428',
+        warning: '#FF6900',
+        error: '#E42525',
+        info: '#00B0CA',
       },
       fontFamily: {
         sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
         display: ['Inter', 'Helvetica Neue', 'sans-serif'],
       },
       backgroundImage: {
-        // Gradientes Verisure
-        'gradient-fitzone': 'linear-gradient(135deg, #ED002F 0%, #B30024 100%)',
-        'gradient-fitzone-dark': 'linear-gradient(135deg, #141826 0%, #0B0E16 100%)',
-        'gradient-fitzone-energy': 'linear-gradient(135deg, #ED002F 0%, #F59E0B 100%)',
-        'gradient-fitzone-tech': 'linear-gradient(135deg, #06B6D4 0%, #22D3EE 100%)',
-        'gradient-fitzone-premium': 'linear-gradient(135deg, #0B0E16 0%, #141826 50%, #ED002F 100%)',
-        'gradient-hero': 'linear-gradient(180deg, #0B0E16 0%, #141826 100%)',
+        // Gradientes Auna — teal y navy
+        'gradient-fitzone': 'linear-gradient(135deg, #0096AD 0%, #007A8C 100%)',
+        'gradient-fitzone-dark': 'linear-gradient(135deg, #0D1436 0%, #0096AD 100%)',
+        'gradient-fitzone-energy': 'linear-gradient(135deg, #0096AD 0%, #C2DF0A 100%)',
+        'gradient-fitzone-tech': 'linear-gradient(135deg, #00B0CA 0%, #33C3D9 100%)',
+        'gradient-fitzone-premium': 'linear-gradient(135deg, #0D1436 0%, #007A8C 50%, #0096AD 100%)',
+        'gradient-hero': 'linear-gradient(180deg, #0D1436 0%, #102047 100%)',
       },
       boxShadow: {
-        'fitzone': '0 20px 50px rgba(237, 0, 47, 0.15)',
-        'fitzone-lg': '0 30px 60px rgba(237, 0, 47, 0.25)',
-        'fitzone-glow': '0 0 30px rgba(237, 0, 47, 0.4)',
-        'card': '0 4px 20px rgba(0, 0, 0, 0.3)',
-        'card-hover': '0 8px 30px rgba(237, 0, 47, 0.2)',
+        'fitzone': '0 12px 32px rgba(0, 150, 173, 0.12)',
+        'fitzone-lg': '0 20px 45px rgba(13, 20, 54, 0.12)',
+        'fitzone-glow': '0 0 24px rgba(0, 150, 173, 0.25)',
+        'card': '0 4px 18px rgba(13, 20, 54, 0.08)',
+        'card-hover': '0 8px 28px rgba(0, 150, 173, 0.15)',
       },
       animation: {
         'fadeIn': 'fadeIn 0.5s ease-in-out',
@@ -98,8 +99,8 @@ export default {
           '100%': { transform: 'translateY(0)', opacity: '1' },
         },
         pulseGlow: {
-          '0%, 100%': { boxShadow: '0 0 20px rgba(237, 0, 47, 0.3)' },
-          '50%': { boxShadow: '0 0 40px rgba(237, 0, 47, 0.6)' },
+          '0%, 100%': { boxShadow: '0 0 16px rgba(0, 150, 173, 0.25)' },
+          '50%': { boxShadow: '0 0 32px rgba(0, 150, 173, 0.45)' },
         },
         bounceSubtle: {
           '0%, 100%': { transform: 'translateY(0)' },
